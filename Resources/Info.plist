@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>app.trykuma.open</string>
+    <key>CFBundleName</key>
+    <string>Kuma</string>
+    <key>CFBundleExecutable</key>
+    <string>iphone-use</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon.icns</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.2.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Kuma shows up as a Bluetooth keyboard and mouse so it can tap and type on your iPhone.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Kuma reads your iPhone's screen over USB, the same way QuickTime does.</string>
+</dict>
+</plist>
