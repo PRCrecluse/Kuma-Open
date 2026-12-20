@@ -9,15 +9,15 @@
 
 View iPhone screens side by side on macOS, select a device and switch to a focused view. Kuma Open uses USB for the display and supports Bluetooth keyboard and mouse input. A local MCP server is available on demand.
 
-## See the workbench in 19 seconds
+## Web demo · 17 seconds
 
-[![Three sample screens, a single-device view and the local API guide](docs/kuma-open.gif)](docs/kuma-open.mp4)
+[![Open Single device from the Dashboard, view three screens and focus on one iPhone](docs/kuma-open.gif)](docs/kuma-open.mp4)
 
-[Watch the MP4](docs/kuma-open.mp4) · [Follow the walkthrough](docs/demo.md)
+[Watch the MP4](docs/kuma-open.mp4) · [Walkthrough](docs/demo.md) · [Web demo files](Panel)
 
-The native app renders all three sample screens offline. The demo sends no input to a phone.
+Open [Panel/index.html](Panel/index.html) locally in your browser. Choose **单机面板** (Single device) to see the grid, then click a screen to focus on it. All three phones are samples. The web demo runs offline and sends no device input.
 
-## Try it without a phone
+## Try the Mac app without a phone
 
 On macOS 14 or later with Swift 6, run these commands from the repository root.
 

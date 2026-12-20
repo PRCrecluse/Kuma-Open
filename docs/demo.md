@@ -1,33 +1,32 @@
-# Kuma Open demo · 工作台演示
+# Kuma · 网页工作台演示
 
-[![Kuma Open offline preview](kuma-open.gif)](kuma-open.mp4)
+[![Kuma Dashboard → 单机面板 → 设备平铺 → 聚焦](kuma-open.gif)](kuma-open.mp4)
 
-[Watch the 19-second MP4 · 播放视频](kuma-open.mp4) · [English](../README.md) · [中文](../README.zh-CN.md)
+[播放视频 · Watch the MP4](kuma-open.mp4) · [中文说明](../README.zh-CN.md) · [English README](../README.md)
 
-The recording uses native offline preview frames with a pointer and captions added to show each action. The app draws the sample screens locally. No physical iPhone or network service is needed.
+下载并解压仓库，在浏览器中打开 [Panel/index.html](../Panel/index.html)。演示使用三台虚拟设备，不需要账号或真机。点击「重置演示」可清空当前页面的记录和选择。
 
-视频采用原生离线预览画面，后期添加了指针和操作提示。设备画面由应用在本地绘制，全程未连接真机。
+Open [Panel/index.html](../Panel/index.html) from a local copy of the repository. The web demo uses three sample devices and runs offline. Choose **重置演示** to clear the session.
 
-| Time | Try it in the English UI | 中文操作 |
+| 时间 | 操作 | What to look for |
 | --- | --- | --- |
-| 00:00 | Compare the three sample screens and their input status. | 查看三台示例设备的画面和输入状态。 |
-| 00:02.5 | Select **iPhone 2**. Check the device name in the right panel. | 选择第二台设备，核对右侧设备名称。 |
-| 00:05 | Choose **Focus** to view just the selected phone. | 切到聚焦视图，单独查看第二台手机。 |
-| 00:07.5 | Select **iPhone 1** without leaving Focus. | 在聚焦视图下切回第一台手机。 |
-| 00:10 | Choose **Grid** to restore the three cards. | 切回平铺视图。 |
-| 00:12.5 | Open **Scripts & API**. The guide shows example requests and leaves the API off. | 查看脚本与 API 说明。打开说明不会启用服务。 |
-| 00:16.5 | Close the guide and return to the workbench. | 关闭说明，回到工作台。 |
+| 00:00 | 在 Dashboard 查看在线设备、投屏数量和当前设备。 | Check the three connected sample screens. |
+| 00:03 | 点击「单机面板」，先进入设备平铺。 | **Single device** opens the grid. |
+| 00:06 | 点击 iPhone 02 的画面，进入聚焦。 | Select the middle phone to inspect it. |
+| 00:09 | 在左侧切换到 iPhone 03。 | The screen and device details change together. |
+| 00:12 | 点击「返回设备平铺」，第三台仍保持选中。 | Return to the grid with iPhone 03 selected. |
+| 00:15 | 回到 Dashboard，核对当前设备。 | The Dashboard now shows iPhone 03. |
 
-## Reproduce · 本地体验
+## Mac 应用 · Native app
+
+视频录制的是网页交互。Mac 应用 v0.2.0 的离线预览直接从设备平铺开始，可在平铺与聚焦之间切换。
+
+The video shows the web demo. Version 0.2.0 of the native Mac app opens directly in the grid. To try its offline preview, run the following commands from the repository root.
 
 ```sh
 swift build -j 5
 .build/debug/iphone-use --offline --devices 3 --en
 ```
-
-Omit `--en` for Chinese. Remove the device count and add `--empty` to see the first-connection guide.
-
-去掉 `--en` 可使用中文。将 `--devices 3` 替换为 `--empty` 可查看首次接入引导。
 
 ## Checks for 0.2.0 · 验证范围
 

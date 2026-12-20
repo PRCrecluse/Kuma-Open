@@ -9,15 +9,15 @@
 
 在 Mac 上并排查看 iPhone 画面，选中一台后切到聚焦视图。通过 USB 查看画面，用蓝牙键鼠操作，也可以按需启用本机 MCP。开源版在本地运行，不含商业版的云端连接器、团队服务或计费系统。
 
-## 19 秒看工作台
+## 17 秒看网页工作台
 
-[![从三台示例设备切换到聚焦视图，再查看本机 API 说明](docs/kuma-open.gif)](docs/kuma-open.mp4)
+[![从 Dashboard 进入单机面板，平铺查看三台设备，再聚焦其中一台](docs/kuma-open.gif)](docs/kuma-open.mp4)
 
-[播放 MP4](docs/kuma-open.mp4) · [分步演示](docs/demo.md)
+[播放 MP4](docs/kuma-open.mp4) · [分步演示](docs/demo.md) · [网页演示文件](Panel)
 
-画面来自原生应用的离线预览。三台设备均为示例，未操作真机。
+下载仓库后，用浏览器打开 [Panel/index.html](Panel/index.html)。在 Dashboard 点击「单机面板」，先平铺查看三台设备，再点一台进入聚焦。网页使用离线示例，不连接真机。
 
-## 本机设备工具的离线预览
+## Mac 应用离线预览
 
 需要 macOS 14 或更高版本及 Swift 6 工具链。从仓库根目录运行以下命令。
 
